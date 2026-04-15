@@ -1,0 +1,31 @@
+data_pedido,produto,categoria,quantidade,preco_unitario
+2024-01-05,Smartphone Samsung A54,Eletrônicos,2,1899.90
+2024-01-08,Tênis Nike Air Max,Esporte,1,599.90
+2024-01-10,Notebook Dell Inspiron,Eletrônicos,1,3499.00
+2024-01-15,Camiseta Polo,Vestuário,3,89.90
+2024-01-18,Fone de Ouvido JBL,Eletrônicos,4,249.90
+2024-01-22,Calça Jeans,Vestuário,2,159.90
+2024-01-25,Smartwatch Xiaomi,Eletrônicos,1,799.90
+2024-02-02,Tênis Adidas,Esporte,2,449.90
+2024-02-05,Smartphone Samsung A54,Eletrônicos,1,1899.90
+2024-02-10,Mochila Escolar,Acessórios,5,79.90
+2024-02-14,Notebook Dell Inspiron,Eletrônicos,2,3499.00
+2024-02-18,Camiseta Polo,Vestuário,4,89.90
+2024-02-20,Fone de Ouvido JBL,Eletrônicos,3,249.90
+2024-02-25,Relógio Casio,Acessórios,2,189.90
+2024-03-01,Smartphone Samsung A54,Eletrônicos,3,1899.90
+2024-03-05,Tênis Nike Air Max,Esporte,2,599.90
+2024-03-08,Tênis Adidas,Esporte,1,449.90
+2024-03-12,Calça Jeans,Vestuário,3,159.90
+2024-03-15,Notebook Dell Inspiron,Eletrônicos,1,3499.00
+2024-03-18,Mochila Escolar,Acessórios,4,79.90
+2024-03-20,Smartwatch Xiaomi,Eletrônicos,2,799.90
+2024-03-25,Camiseta Polo,Vestuário,6,89.90
+2024-03-28,Relógio Casio,Acessórios,1,189.90
+2024-04-02,Fone de Ouvido JBL,Eletrônicos,5,249.90
+2024-04-05,Smartphone Samsung A54,Eletrônicos,2,1899.90
+2024-04-10,Tênis Nike Air Max,Esporte,3,599.90
+2024-04-14,Notebook Dell Inspiron,Eletrônicos,1,3499.00
+2024-04-18,Calça Jeans,Vestuário,2,159.90
+2024-04-22,Mochila Escolar,Acessórios,6,79.90
+2024-04-28,Smartwatch Xiaomi,Eletrônicos,1,799.90
